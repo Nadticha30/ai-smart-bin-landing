@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Smart Bin | นวัตกรรมคัดแยกขยะอัจฉริยะ</title>
+    <meta name="description" content="AI Smart Bin: ถังขยะอัจฉริยะคัดแยกขยะรีไซเคิลด้วย AI (YOLO v8) เพื่อการจัดการขยะที่ยั่งยืน">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Kanit:wght@200;400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">AI<span>SmartBin</span></a>
+            <ul class="nav-links">
+                <li><a href="#vision">วิสัยทัศน์</a></li>
+                <li><a href="#features">ฟีเจอร์</a></li>
+                <li><a href="#how-it-works">การทำงาน</a></li>
+                <li><a href="#team">ทีมงาน</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container grid">
+            <div class="hero-content">
+                <div class="badge">AI-Powered Recycling</div>
+                <h1>ถังขยะอัจฉริยะ<br><span>คัดแยกขยะด้วย AI</span></h1>
+                <p class="lead">ส่งเสริมการแยกขยะตั้งแต่ต้นทาง สร้างจิตสำนึกเพื่อสิ่งแวดล้อมที่ยั่งยืน ด้วยเทคโนโลยี Computer Vision ล่าสุด</p>
+                <div class="cta-group">
+                    <a href="#features" class="btn btn-primary">ดูฟีเจอร์หลัก</a>
+                    <a href="#how-it-works" class="btn btn-outline">วิธีการทำงาน</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="assets/hero.png" alt="AI Smart Bin Hero" class="floating">
+                <div class="glow-effect"></div>
+            </div>
+        </div>
+    </header>
+
+    <section id="vision" class="vision">
+        <div class="container text-center">
+            <h2 class="section-title">แนวคิดและวิสัยทัศน์</h2>
+            <p class="section-subtitle">"ปรับเปลี่ยนพฤติกรรมการทิ้งขยะของผู้ใช้งาน เพื่อเพิ่มมูลค่าให้กับขยะพลาสติก"</p>
+            <div class="vision-card glass">
+                <p>AI Smart Bin คือนวัตกรรมซอฟต์แวร์ปัญญาประดิษฐ์ที่ออกแบบมาเพื่อตรวจสอบขวดพลาสติกก่อนทิ้ง เพื่อให้มั่นใจว่าขวดถูกคัดแยกอย่างถูกต้อง ช่วยลดภาระในกระบวนการรีไซเคิลและเพิ่มมูลค่าให้กับขยะพลาสติก</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title text-center">AI Integration & Features</h2>
+            <div class="features-grid">
+                <div class="feature-card glass">
+                    <div class="icon-box"><i data-lucide="scan-eye"></i></div>
+                    <h3>AI Real-time Detection</h3>
+                    <p>ใช้โมเดล <strong>YOLO</strong> ประมวลผลภาพแบบเรียลไทม์ ตรวจสอบ ฝาขวด, ฉลาก และน้ำคงค้าง</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="icon-box"><i data-lucide="mic-2"></i></div>
+                    <h3>Smart Voice Alert</h3>
+                    <p>แจ้งเตือนด้วยเสียงอัจฉริยะ (ฝา -> ฉลาก -> น้ำ) แก้ปัญหาเสียงซ้อนทับกันได้อย่างสมบูรณ์</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="icon-box"><i data-lucide="zap"></i></div>
+                    <h3>Real-time Processing</h3>
+                    <p>ระบบแจ้งเตือนพร้อมแสดงภาพทันที ไม่เกิดอาการค้างหรือกระตุก (Smooth Flow)</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="icon-box"><i data-lucide="shield-check"></i></div>
+                    <h3>High Stability</h3>
+                    <p>ระบบ Safe Guard แจ้งเตือนภาษาไทยเมื่อเกิดข้อผิดพลาดทางฮาร์ดแวร์ ป้องกันโปรแกรมเด้ง</p>
+                </div>
+            </div>
+
+            <div class="detection-showcase glass">
+                <div class="showcase-content">
+                    <div class="badge">AI Feature highlight</div>
+                    <h2>YOLO Model Detection</h2>
+                    <p>AI ของเราสามารถแยกแยะองค์ประกอบ 3 ส่วนหลักของขวดพลาสติกได้อย่างแม่นยำ:</p>
+                    <ul class="feature-list">
+                        <li><i data-lucide="check-circle" class="text-cyan"></i> <strong>Cap Detection:</strong> ตรวจสอบว่าเปิดฝาหรือยัง</li>
+                        <li><i data-lucide="check-circle" class="text-cyan"></i> <strong>Label Detection:</strong> ตรวจสอบการลอกฉลากออก</li>
+                        <li><i data-lucide="check-circle" class="text-cyan"></i> <strong>Water Detection:</strong> ตรวจสอบน้ำที่คงค้างในขวด</li>
+                    </ul>
+                </div>
+                <div class="showcase-visual">
+                    <img src="assets/detection.png" alt="YOLO Detection Mockup">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="workflow">
+        <div class="container">
+            <h2 class="section-title text-center">การทำงานของระบบ</h2>
+            <div class="steps-grid">
+                <div class="step glass">
+                    <span class="step-num">01</span>
+                    <p>นำขวดพลาสติกเข้ามาในมุมมองของกล้อง</p>
+                </div>
+                <div class="step glass">
+                    <span class="step-num">02</span>
+                    <p>ระบบประมวลผลผ่าน Computer Vision ใน VS Code</p>
+                </div>
+                <div class="step glass">
+                    <span class="step-num">03</span>
+                    <p>AI ประเมินและส่งเสียงแจ้งเตือนแบบเรียลไทม์</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tech-stack" class="tech">
+        <div class="container text-center">
+            <h2 class="section-title">Technology Stack</h2>
+            <div class="tech-icons">
+                <div class="tech-item"><span class="tech-label">Python</span></div>
+                <div class="tech-item"><span class="tech-label">YOLO v8</span></div>
+                <div class="tech-item"><span class="tech-label">OpenCV</span></div>
+                <div class="tech-item"><span class="tech-label">PyTorch</span></div>
+                <div class="tech-item"><span class="tech-label">VS Code</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="team" class="team">
+        <div class="container">
+            <h2 class="section-title text-center">คณะผู้จัดทำ</h2>
+            <div class="team-grid">
+                <!-- Leader -->
+                <div class="team-card glass highlight">
+                    <div class="member-info">
+                        <h3>คุณสร้อยศจี จันทวงค์</h3>
+                        <p class="role">Project Leader & AI (Cap & Label)</p>
+                        <p class="edu">วิศวกรรมคอมพิวเตอร์ มรภ.พิบูลสงคราม</p>
+                        <a href="mailto:soysajee.j@psru.ac.th" class="email">soysajee.j@psru.ac.th</a>
+                    </div>
+                </div>
+                <!-- Member 2 -->
+                <div class="team-card glass">
+                    <div class="member-info">
+                        <h3>คุณณัฐทิชา ศรีสุข</h3>
+                        <p class="role">AI - Water Detection</p>
+                        <p class="edu">วิศวกรรมคอมพิวเตอร์ มรภ.พิบูลสงคราม</p>
+                        <a href="mailto:nadticha.s@psru.ac.th" class="email">nadticha.s@psru.ac.th</a>
+                    </div>
+                </div>
+                <!-- Member 3 -->
+                <div class="team-card glass">
+                    <div class="member-info">
+                        <h3>คุณณัฐชริกา ทรัพย์พิพิษ</h3>
+                        <p class="role">Voice System & Control</p>
+                        <p class="edu">วิศวกรรมคอมพิวเตอร์ มรภ.พิบูลสงคราม</p>
+                        <a href="mailto:natcharika.s@psru.ac.th" class="email">natcharika.s@psru.ac.th</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2026 AI Smart Bin Project. มหาวิทยาลัยราชภัฏพิบูลสงคราม</p>
+            <p class="small">นวัตกรรมเพื่อการจัดการขยะที่เริ่มต้นได้ง่ายๆ ที่หน้าถังขยะ</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
