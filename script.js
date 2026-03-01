@@ -1,41 +1,30 @@
-// Smooth Scrolling for Nav Links
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        document.querySelector(this.getAttribute('href')).scrollIntoView({
-            behavior: 'smooth'
-        });
-    });
-});
+// Initialize Feather/Lucide Icons if present
+if (typeof lucide !== 'undefined') {
+    lucide.createIcons();
+}
 
-// Reveal animations on scroll
-const revealElements = document.querySelectorAll('.glass, .section-title, .hero-content, .hero-image');
+// Ensure active nav link is always correct based on current page
+document.addEventListener('DOMContentLoaded', () => {
+    const links = document.querySelectorAll('.nav-links a');
+    const currentPath = window.location.pathname.split('/').pop() || 'index.html';
 
-const revealObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.style.opacity = '1';
-            entry.target.style.transform = 'translateY(0)';
-            revealObserver.unobserve(entry.target);
+    links.forEach(link => {
+        if (link.getAttribute('href') === currentPath) {
+            link.classList.add('active');
+        } else {
+            link.classList.remove('active');
         }
     });
-}, {
-    threshold: 0.1
-});
 
-revealElements.forEach(el => {
-    el.style.opacity = '0';
-    el.style.transform = 'translateY(30px)';
-    el.style.transition = 'all 0.8s ease-out';
-    revealObserver.observe(el);
-});
-
-// Navbar background change on scroll
-window.addEventListener('scroll', () => {
-    const navbar = document.querySelector('.navbar');
-    if (window.scrollY > 50) {
-        navbar.style.background = 'rgba(5, 5, 5, 0.95)';
-    } else {
-        navbar.style.background = 'rgba(5, 5, 5, 0.8)';
-    }
+    // Subtly animate data points into view
+    const points = document.querySelectorAll('.data-point');
+    points.forEach((point, index) => {
+        point.style.opacity = '0';
+        point.style.transform = 'translateX(-20px)';
+        setTimeout(() => {
+            point.style.transition = 'all 0.5s ease';
+            point.style.opacity = '1';
+            point.style.transform = 'translateX(0)';
+        }, 1000 + (index * 500));
+    });
 });

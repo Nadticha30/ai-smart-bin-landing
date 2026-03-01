@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features | AI Smart Bin</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Kanit:wght@300;600&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="cyber-theme">
+    <div class="cyber-grid"></div>
+
+    <nav class="hud-nav glass-hud">
+        <div class="nav-content">
+            <a href="index.html" class="logo">AI<span>VISION</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">[ CORE_SYSTEM ]</a></li>
+                <li><a href="features.html" class="active">[ YOLO_FEATURES ]</a></li>
+                <li><a href="team.html">[ DEV_TEAM ]</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="page-container">
+        <h1 class="section-heading text-center glow-text">SYSTEM_FEATURES_</h1>
+        <p class="text-center thai-desc mb-4">ระบบประมวลผลวิดีโอเรียลไทม์ พร้อมการแจ้งเตือนเสียงอัจฉริยะ</p>
+
+        <div class="feature-grid">
+            <!-- Detection Card -->
+            <div class="cyber-card glass-hud">
+                <div class="card-icon"><i data-lucide="scan-line"></i></div>
+                <h3>AI Real-time Detection</h3>
+                <p>โมเดล AI <b>YOLO v8</b> จะตรวจสอบข้อมูลขวดพลาสติกแบบสดๆ จากกล้อง เพื่อแยกแยะ:</p>
+                <ul class="tech-list">
+                    <li><span class="text-cyan">></span> ฝาขวด (Cap)</li>
+                    <li><span class="text-cyan">></span> ฉลาก (Label)</li>
+                    <li><span class="text-cyan">></span> น้ำคงค้าง (Liquid/Water)</li>
+                </ul>
+            </div>
+
+            <!-- Voice Alert Card -->
+            <div class="cyber-card glass-hud">
+                <div class="card-icon"><i data-lucide="volume-2"></i></div>
+                <h3>Smart Voice Alert Engine</h3>
+                <p>แจ้งเตือนเสียงภาษาไทยตาม <b>การจัดลำดับความสำคัญ (Priority Logic)</b>:</p>
+                <div class="logic-flow">
+                    <span>ฝา</span> <i data-lucide="chevron-right" class="text-cyan"></i>
+                    <span>ฉลาก</span> <i data-lucide="chevron-right" class="text-cyan"></i>
+                    <span>น้ำ</span>
+                </div>
+                <p class="small text-muted mt-2">ไม่มีการพูดแทรกกัน เสียงคมชัด</p>
+            </div>
+
+            <!-- Processing Card -->
+            <div class="cyber-card glass-hud">
+                <div class="card-icon"><i data-lucide="cpu"></i></div>
+                <h3>Real-time Parallel Processing</h3>
+                <p>ประมวลผลเสียงแจ้งเตือนไปพร้อมกับการเรนเดอร์ภาพจากกล้อง ไม่ทำให้ภาพกระตุก
+                    หรือหยุดชะงักระหว่างดึงข้อมูล (Smooth Processing)</p>
+            </div>
+
+            <!-- Stability Card -->
+            <div class="cyber-card glass-hud">
+                <div class="card-icon"><i data-lucide="shield-alert"></i></div>
+                <h3>System Safe Guard</h3>
+                <p>ระบบแจ้งเตือนกรณีข้อผิดพลาดของฮาร์ดแวร์ (เช่น กล้องหลุด) ป้องกันไม่ให้โปรแกรมปิดตัวเอง 100%</p>
+            </div>
+        </div>
+
+        <div class="workflow-section mt-5">
+            <h2 class="glow-text text-center">[ WORKFLOW_PROTOCOL ]</h2>
+            <div class="workflow-steps">
+                <div class="w-step glass-hud">
+                    <span class="step-num">01</span>
+                    <p>นำขวดมาจ่อหน้าเลนส์ระบบ</p>
+                </div>
+                <div class="w-step glass-hud">
+                    <span class="step-num">02</span>
+                    <p>VS Code ประมวลผลลแบบเรียลไทม์</p>
+                </div>
+                <div class="w-step glass-hud">
+                    <span class="step-num">03</span>
+                    <p>AI ตรวจจับและแจ้งเตือนด้วยเสียง</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>
